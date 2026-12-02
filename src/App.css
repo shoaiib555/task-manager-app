@@ -6,7 +6,7 @@
 
 body {
   background: linear-gradient(45deg, rgba(46, 144, 118, 0.579), rgba(13, 14, 14, 0.64));
-  min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -16,7 +16,7 @@ body {
 .main-sec {
   width: 95vw;
   max-width: 450px;
-  min-height: 85vh;
+  min-height: 85dvh;
   padding: 20px 8px;
   background-color: rgba(27, 17, 32, 0.859);
   border-radius: 30px;
@@ -64,7 +64,7 @@ body {
   }
 
   .main-sec {
-    max-height: 85vh;
+
     width: 100%;
     padding: 10px 7px;
     border-radius: 20px;
