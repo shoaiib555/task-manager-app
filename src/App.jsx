@@ -60,7 +60,7 @@ function App() {
         <p className=" text-center customColor2">
           Organize and manage your daily tasks.
         </p>
-        <div className="d-flex gap-2 gap-sm-3 mt-4 mb-4 px-2 px-sm-3">
+        <div className="d-flex gap-2 gap-sm-3 mt-4 mb-5 px-2 px-sm-3">
           <div className="d-flex flex-column flex-grow-1">
             <input
               className="form-control"
@@ -89,10 +89,7 @@ function App() {
             No tasks available yet
           </p>
         ) : (
-          <div
-            className="overflow-y-auto custom-scroll pe-3"
-            style={{ maxHeight: "320px" }}
-          >
+          <div className="overflow-y-auto custom-scroll pe-2">
             {todos.map((todo, index) => (
               <div
                 key={index}
@@ -111,7 +108,7 @@ function App() {
             ))}
           </div>
         )}
-        <div className="d-flex justify-content-center mt-2">
+        <div className="d-flex justify-content-center mt-3 mb-0">
           {todos.length > 0 && (
             <button className="btn btn-warning btn-sm" onClick={handleClearAll}>
               Clear All
