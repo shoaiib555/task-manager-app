@@ -54,7 +54,9 @@ function App() {
   return (
     <>
       <div className="main-sec">
-        <h2 className="text-center fs-2 fw-bold customColor1">Task Manager</h2>
+        <h2 className="text-center fs-2 fw-bold mt-2 customColor1">
+          Task Manager
+        </h2>
         <p className=" text-center customColor2">
           Organize and manage your daily tasks.
         </p>
