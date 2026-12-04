@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import iconImg from "./assets/task-icon.png";
 
 function App() {
   const [task, setTask] = useState("");
@@ -54,9 +55,12 @@ function App() {
   return (
     <>
       <div className="main-sec">
-        <h2 className="text-center fs-2 fw-bold mt-2 customColor1">
-          Task Manager
-        </h2>
+        <div className="d-flex align-items-center gap-2 gap-sm-3 justify-content-center">
+          <img src={iconImg} alt="icon" className="icon-img mt-1" />
+          <h2 className="text-center fs-2 fw-bold mt-2 customColor1">
+            Task Manager
+          </h2>
+        </div>
         <p className=" text-center customColor2">
           Organize and manage your daily tasks.
         </p>
@@ -93,7 +97,7 @@ function App() {
             {todos.map((todo, index) => (
               <div
                 key={index}
-                className="d-flex justify-content-between align-items-start gap-4"
+                className="d-flex justify-content-between align-items-start gap-2 gap-sm-4"
               >
                 <ul className="ps-3">
                   <li className="fs-6 text-break customColor2 mb-1">{todo}</li>
